@@ -1,0 +1,25 @@
+tree1=98
+tree2=94
+tree3=41
+tree4=95
+tree5=11
+sum=tree1+tree2+tree3+tree4+tree5
+print(sum)
+average=sum/5
+print(average)
+amount=int(input("entertheamountforwithdraw"))
+note=amount//100
+note2=(amount%100)//50
+note3=((amount%100)%50)//10
+print(note)
+print(note2)
+print(note3)
+print("enter the subject marks:")
+math=int(input("math"))
+english=int(input("english"))
+science=int(input("science"))
+german=int(input("german"))
+history=int(input("history"))
+sum=english+science+german+history
+percent=(sum/500)*100
+print(percent)
